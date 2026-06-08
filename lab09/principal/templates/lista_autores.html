@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Autores y Libros</title>
+  </head>
+  <body>
+    <h1>Autores y sus libros</h1>
+
+    {% for autor in autores %}
+    <h2>{{ autor.nombre }}</h2>
+
+    <ul>
+      {% for libro in autor.libro_set.all %}
+      <li>{{ libro.titulo }}</li>
+      {% endfor %}
+    </ul>
+
+    {% endfor %}
+  </body>
+</html>
